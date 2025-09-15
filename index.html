@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Authentication System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1 class="heading">SecureLog</h1>
+        <p class="subheading">Your trusted partner in secure logging solutions.</p>
+    </header>
+    <div class="container" id="auth-container">
+        <div id="login-form" style="display: block;">
+            <h2 class="contain-head">Welcome back ☺️</h2>
+            <form id="loginForm">
+                <input type="email" id="login-email" placeholder="Email" required>
+                <input type="password" id="login-password" placeholder="Password" required>
+                <label for="remember" style="display: flex; align-items: center; justify-content: flex-start;">
+                    <input type="checkbox" id="remember"> Remember Me
+                </label>
+                <button type="submit">Login</button>
+            </form>
+            <div id="login-error" class="error"></div>
+            <div id="login-message" class="message"></div>
+            <div class="toggle" onclick="toggleForm()">Don't have an account? Register</div>
+        </div>
+
+        <div id="register-form" style="display: none;">
+            <h2 class="contain-head">Register here!</h2>
+            <form id="registerForm">
+                <input type="text" id="register-name" placeholder="Name" required>
+                <input type="email" id="register-email" placeholder="Email" required>
+                <input type="password" id="register-password" placeholder="Password" required>
+                <input type="password" id="register-confirm" placeholder="Confirm Password" required>
+                <div id="password-strength" class="password-strength"></div>
+                <button type="submit">Register</button>
+            </form>
+            <div id="register-error" class="error"></div>
+            <div id="register-message" class="message"></div>
+            <div class="toggle" onclick="toggleForm()">Already have an account? Login</div>
+        </div>
+    </div>
+
+    <div class="container secured" id="secured-container">
+        <div class="secured">
+            <h3>Welcome to the Secured Page!</h3>
+            <p>This is a protected area accessible only after login.</p>
+            <p><strong>User:</strong> <span id="user-name"></span></p>
+            <button class="logout-btn" onclick="logout()">Logout</button>
+        </div>
+    </div>
+<script src="script.js"></script>
+</body>
+
+</html>
